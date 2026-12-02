@@ -2,15 +2,15 @@ class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
         int n=nums.size();
-        sort(nums.begin(),nums.end());
+        map<int,int> mpp;
 
-        for(int i=0;i<n-1;i++)
+        for(int i=0;i<n;i++)
         {
-            if(nums[i]==nums[i+1])
-            {
-                return true;
-            }
+            if(mpp.find(nums[i]) != mpp.end()) return true;
+            
+            mpp[nums[i]]++;
         }
+
         return false;
     }
 };
