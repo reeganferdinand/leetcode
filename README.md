@@ -76,6 +76,7 @@ to track my dsa solving
 | [0126-word-ladder-ii](https://github.com/reeganferdinand/leetcode/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/reeganferdinand/leetcode/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/reeganferdinand/leetcode/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/reeganferdinand/leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/reeganferdinand/leetcode/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/reeganferdinand/leetcode/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/reeganferdinand/leetcode/tree/master/0402-remove-k-digits) |
@@ -131,6 +132,7 @@ to track my dsa solving
 | [0169-majority-element](https://github.com/reeganferdinand/leetcode/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/reeganferdinand/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/reeganferdinand/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/reeganferdinand/leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/reeganferdinand/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/reeganferdinand/leetcode/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/reeganferdinand/leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -154,6 +156,7 @@ to track my dsa solving
 | [0169-majority-element](https://github.com/reeganferdinand/leetcode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/reeganferdinand/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/reeganferdinand/leetcode/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/reeganferdinand/leetcode/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/reeganferdinand/leetcode/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/reeganferdinand/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/reeganferdinand/leetcode/tree/master/0451-sort-characters-by-frequency) |
