@@ -2,11 +2,11 @@ class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
         int n=nums.size();
-        if(n==1) return nums;
+
+        vector<vector<int>> freq(n+1);
         
         vector<int> ans;
-        
-
+ 
         map<int,int> mpp;
 
         for(int i:nums)
@@ -14,24 +14,23 @@ public:
             mpp[i]++;
         }
 
-        vector<pair<int,int>> freq;
-
-        for(auto it: mpp)
+        for(auto it:mpp)
         {
-            freq.push_back({it.second,it.first});
+            freq[it.second].push_back(it.first);
         }
 
-        sort(freq.begin(),freq.end());
-
-        int m=freq.size()-1;
-
-        while(k>0)
+        for(int i=n;i>=1 && k>0 ;i--)
         {
-            ans.push_back(freq[m--].second);
-            k--;
+            if(freq[i].size()>0)
+            {
+                for(int j=0;j<freq[i].size()&& k>0 ;j++)
+                {
+                    ans.push_back(freq[i][j]);
+                    k--;
+                }
+            }
         }
 
         return ans;
-
     }
 };
