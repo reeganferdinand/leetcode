@@ -13,6 +13,7 @@ to track my dsa solving
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/reeganferdinand/leetcode/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/reeganferdinand/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/reeganferdinand/leetcode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/reeganferdinand/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/reeganferdinand/leetcode/tree/master/0027-remove-element) |
@@ -112,6 +113,7 @@ to track my dsa solving
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/reeganferdinand/leetcode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/reeganferdinand/leetcode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/reeganferdinand/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/reeganferdinand/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -334,6 +336,7 @@ to track my dsa solving
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/reeganferdinand/leetcode/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/reeganferdinand/leetcode/tree/master/0402-remove-k-digits) |
 | [0767-reorganize-string](https://github.com/reeganferdinand/leetcode/tree/master/0767-reorganize-string) |
 ## Monotonic Stack
