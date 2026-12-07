@@ -3,33 +3,24 @@ public:
     void moveZeroes(vector<int>& nums) {
 
         int l=0;
-        while(l<nums.size() && nums[l]!=0)
-        {
-            l++;
-        }
+        int r=0;
 
-        int r=l;
-        while(r<nums.size() && nums[r]==0)
-        {
-            r++;
-        }
+        int n=nums.size();
 
-        while(r<nums.size())
+        while(l<=r && r<n)
         {
-            if(nums[r]!=0)
+            while(l<n && nums[l]!=0) l++;
+
+            r=l;
+
+            while(r<n && nums[r]==0) r++;
+
+            if(l<=r && r<n) 
             {
                 swap(nums[l],nums[r]);
-                l++;
             }
 
-            r++;
+            l++;
         }
-
-
-
-
-
-
-
     }
 };
