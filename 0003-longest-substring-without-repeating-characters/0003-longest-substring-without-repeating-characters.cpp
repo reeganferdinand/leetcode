@@ -3,25 +3,27 @@ public:
     int lengthOfLongestSubstring(string s) {
        int ans=0;
 
-       for(int i=0;i<s.size();i++)
-       {
-            vector<int> hash(256,0);
+       int l=0;
+       int r=0;
 
-            for(int j=i;j<s.size();j++)
+       map<char,int> mpp;
+
+       while(r<s.size())
+       {
+            if(mpp.find(s[r])==mpp.end() || (mpp[s[r]]<l))
             {
-                if(hash[s[j]]==0)
-                {
-                    hash[s[j]]=1;
-                    ans=max(ans,j-i+1);
-                }
-                else 
-                {
-                    break;
-                }
+                ans=max(ans,r-l+1);
+                mpp[s[r]]=r;
             }
+            else
+            {
+                l=mpp[s[r]]+1;
+                continue;
+            }
+            r++;
+
        }
 
        return ans;
-
     }
 };
