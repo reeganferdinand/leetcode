@@ -51,6 +51,7 @@ to track my dsa solving
 | [0704-binary-search](https://github.com/reeganferdinand/leetcode/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/reeganferdinand/leetcode/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/reeganferdinand/leetcode/tree/master/0739-daily-temperatures) |
+| [0904-fruit-into-baskets](https://github.com/reeganferdinand/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0973-k-closest-points-to-origin](https://github.com/reeganferdinand/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/reeganferdinand/leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/reeganferdinand/leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -151,6 +152,7 @@ to track my dsa solving
 | [0496-next-greater-element-i](https://github.com/reeganferdinand/leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/reeganferdinand/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0767-reorganize-string](https://github.com/reeganferdinand/leetcode/tree/master/0767-reorganize-string) |
+| [0904-fruit-into-baskets](https://github.com/reeganferdinand/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/reeganferdinand/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Divide and Conquer
 |  |
@@ -255,6 +257,7 @@ to track my dsa solving
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/reeganferdinand/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/reeganferdinand/leetcode/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/reeganferdinand/leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/reeganferdinand/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/reeganferdinand/leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Tree
