@@ -7,6 +7,7 @@ to track my dsa solving
 |  |
 | ------- |
 | [0078-subsets](https://github.com/reeganferdinand/leetcode/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/reeganferdinand/leetcode/tree/master/0191-number-of-1-bits) |
 | [0461-hamming-distance](https://github.com/reeganferdinand/leetcode/tree/master/0461-hamming-distance) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/reeganferdinand/leetcode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Array
@@ -164,6 +165,7 @@ to track my dsa solving
 | [0023-merge-k-sorted-lists](https://github.com/reeganferdinand/leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/reeganferdinand/leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/reeganferdinand/leetcode/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/reeganferdinand/leetcode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/reeganferdinand/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/reeganferdinand/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/reeganferdinand/leetcode/tree/master/0973-k-closest-points-to-origin) |
